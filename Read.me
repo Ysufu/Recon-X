@@ -1,0 +1,118 @@
+# 🔍 ReconX v3.0
+
+> **Multi-tool suite untuk Bug Hunting, Network Recon, dan Utilitas Terminal — berbasis Python, cocok untuk Termux & Linux.**
+
+---
+
+## ✨ Fitur Utama
+
+### 🐛 Bug Hunter
+- Directory & file fuzzing
+- Subdomain enumeration
+- API endpoint discovery
+- Vulnerability parameter scanning
+- Backup file finder
+- HTTP Request Smuggling detection
+
+### 🌐 Network Tools
+- Ping, Traceroute, Port Scanner
+- DNS Resolver
+- My IP & Interface Info
+- Bandwidth Monitor
+- LAN Scanner & ARP Scan
+- HTTP Header Inspector
+- Subnet Calculator
+- MAC Vendor Lookup
+- Packet Loss Test
+- HTTP Timing Analyzer
+- Speed Test & Connection Test
+
+### 🎨 Style Tools
+- Text styling & banner generator *(via menu style)*
+
+### 📥 Download Tools
+- Utilitas download dari terminal *(via menu download)*
+
+---
+
+## 📁 Struktur File
+
+```
+ReconX/
+├── login.py      # Entry point — sistem login
+├── tools.py      # Menu utama & semua fitur
+└── cup_db.py     # Database username & password
+```
+
+---
+
+## ⚙️ Requirements
+
+- Python 3.x
+- Library: `requests`
+
+Install dependency:
+```bash
+pip install requests
+```
+
+---
+
+## 🚀 Cara Penggunaan
+
+**1. Clone repo ini:**
+```bash
+git clone https://github.com/username/ReconX.git
+cd ReconX
+```
+
+**2. Install requirements:**
+```bash
+pip install requests
+```
+
+**3. Jalankan via login.py:**
+```bash
+python login.py
+```
+
+> ⚠️ Jangan jalankan `tools.py` langsung — akses akan ditolak tanpa login.
+
+**4. Login dengan akun yang terdaftar, lalu pilih menu yang diinginkan.**
+
+---
+
+## 🔐 Sistem Login
+
+ReconX dilindungi sistem login sederhana:
+- Maksimal **3 kali** percobaan login
+- Jika melebihi batas, program otomatis berhenti
+- Akun dikelola di `cup_db.py`
+
+Untuk menambah user baru, edit `cup_db.py`:
+```python
+user_db = {
+    'username_kamu': 'password_kamu',
+}
+```
+
+---
+
+## ⚠️ Disclaimer
+
+> Tool ini dibuat **hanya untuk keperluan edukasi dan pengujian pada sistem yang kamu miliki sendiri atau sudah mendapat izin resmi.**
+>
+> Penggunaan tanpa izin pada sistem orang lain adalah **ilegal**. Developer tidak bertanggung jawab atas penyalahgunaan tool ini.
+
+---
+
+## 👤 Author
+
+**Muhammad Yusup**
+- GitHub: [@Yusdev1](https://github.com/Yusdev1)
+
+---
+
+## 📄 License
+
+MIT License — bebas digunakan dan dimodifikasi dengan menyertakan kredit.
